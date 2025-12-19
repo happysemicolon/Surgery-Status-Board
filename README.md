@@ -3,7 +3,7 @@
 ## 📖 About the Project
 The **Surgery Status Board** is a frontend web application designed to help surgical center staff track patients and allow families in waiting rooms to monitor the progress of their loved one’s surgery in real time. By digitizing the surgery workflow, the app reduces stress for companions in the waiting area and improves communication between medical teams and patient families.
 
-This project was created as part of **Chingu Voyage 56 pre-work**, aiming to demonstrate a complete frontend workflow with React, TailwindCSS, and state management.
+This project was created as part of **happysemicolon**, aiming to demonstrate a complete frontend workflow with React, TailwindCSS, and state management.
 
 LIVE LINK : [Surgery Status Board](http://surgery-status-board.netlify.app/)
 
@@ -107,15 +107,6 @@ git clone https://github.com/yourusername/surgery-status-board.git
 cd surgery-status-board
 ```
 Visit in browser: http://localhost:3000
-
----
-
-## 👥 Authors
-
-- Josh Ebhamen - [Frontend developer](https://github.com/Isaacjosh23)
-- Ouassima ELYAKOUBI - [Frontend developer](https://github.com/ouassimaELYAKOUBI)
-- Emily Morgan - [Scrum Master](https://www.linkedin.com/in/agilem/)
-
 
 
 ---
